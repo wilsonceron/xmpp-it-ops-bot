@@ -1,0 +1,2 @@
+*.md linguist-detectable=false
+docs/** linguist-documentation=true

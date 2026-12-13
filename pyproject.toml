@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xmpp-it-ops-bot"
+version = "1.0.0"
+description = "XMPP chat-ops bot for IT operations: directory-group access control, firewall dynamic lists, VPN/USB grants, patch reporting, audit logging"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Wilson Ceron" }]
+dependencies = []
+
+[project.optional-dependencies]
+live = ["slixmpp>=1.8", "ldap3>=2.9", "elasticsearch>=8"]
+dev = ["mkdocs-material>=9"]
+
+[project.scripts]
+xmpp-it-ops-bot = "xmpp_it_ops_bot.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
