@@ -42,6 +42,7 @@ nav:
   - Commands: commands.md
   - Security model: security-model.md
   - Usage: usage.md
+  - Code reference: api.md
 
 plugins:
   - social
